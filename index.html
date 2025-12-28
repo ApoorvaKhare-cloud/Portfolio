@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>APOORVA KHARE | Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(120deg, #fdfbfb, #f0f4ff, #faf5ff);
+      color: #1e293b;
+      overflow-x: hidden;
+    }
+
+    /* Decorative blobs */
+    .blob {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+      opacity: 0.4;
+      z-index: -1;
+    }
+
+    .blob.one {
+      width: 320px;
+      height: 320px;
+      background: #c7d2fe;
+      top: -100px;
+      left: -100px;
+    }
+
+    .blob.two {
+      width: 300px;
+      height: 300px;
+      background: #fbcfe8;
+      top: 300px;
+      right: -120px;
+    }
+
+    .blob.three {
+      width: 260px;
+      height: 260px;
+      background: #ddd6fe;
+      bottom: -100px;
+      left: 40%;
+    }
+
+    header {
+      text-align: center;
+      padding: 110px 20px 80px;
+    }
+
+    header h1 {
+      font-size: 3.2rem;
+      font-weight: 600;
+      letter-spacing: -1px;
+    }
+
+    header p {
+      margin-top: 14px;
+      font-size: 1.2rem;
+      color: #475569;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 80px 20px;
+    }
+
+    h2 {
+      font-size: 2.2rem;
+      margin-bottom: 28px;
+      font-weight: 500;
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(14px);
+      border-radius: 22px;
+      padding: 40px;
+      box-shadow: 0 25px 50px rgba(0,0,0,0.08);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      padding: 28px;
+      border-radius: 20px;
+      box-shadow: 0 18px 35px rgba(0,0,0,0.08);
+      transition: all 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      color: #64748b;
+      font-size: 0.95rem;
+    }
+
+    a {
+      color: #6366f1;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- background blobs -->
+  <div class="blob one"></div>
+  <div class="blob two"></div>
+  <div class="blob three"></div>
+
+  <!-- HERO -->
+  <header>
+    <h1>APOORVA KHARE</h1>
+    <p>Computer Science Engineering (AI) Student · Aspiring Software Engineer</p>
+  </header>
+
+  <!-- ABOUT -->
+  <section>
+    <div class="glass">
+      <h2>About Me</h2>
+      <p>
+        I am a Computer Science Engineering student specializing in Artificial Intelligence.
+        I enjoy building things with intention, learning deeply, and growing steadily toward
+        a global career in technology. I value clarity, consistency, and quiet confidence in
+        both life and work.
+      </p>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section>
+    <h2>Education</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>B.Tech – Computer Science (AI)</h3>
+        <p><strong>College:</strong> Galogotia's College of Engineering and Technology</p>
+        <p><strong>Duration:</strong> 2024 – 2028</p>
+        <p>
+          Focused on core computer science subjects, programming, problem-solving,
+          and foundational AI concepts.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section>
+    <h2>Skills</h2>
+    <div class="grid">
+      <div class="card">C++</div>
+      <div class="card">Python</div>
+      <div class="card">HTML & CSS</div>
+      <div class="card">JavaScript</div>
+      <div class="card">Data Structures & Algorithms</div>
+      <div class="card">Git & GitHub</div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section>
+    <div class="glass">
+      <h2>Contact</h2>
+      <p>Email: apoorvakhare01@gmail.com</p>
+      <p>GitHub: <a href="#">github.com/yourusername</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/apoorva-khare-06ba75321">linkedin.com/in/your-name</a></p>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Apoorva Khare · Designed with care
+  </footer>
+
+</body>
+</html>
